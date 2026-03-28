@@ -230,3 +230,4 @@ pytest tests/test_pipeline.py -v
 
 MIT License — For research and educational purposes.
 # CAPSTONE_IA_02_DEMO
+# CAPSTONE_IA_02_DEMO
